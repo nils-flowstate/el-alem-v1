@@ -1,0 +1,7 @@
+services:
+  website:
+    build: .
+    container_name: el-alem-v1
+    ports:
+      - "3003:80"
+    restart: unless-stopped

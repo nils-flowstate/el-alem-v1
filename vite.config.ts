@@ -40,12 +40,23 @@ export default defineConfig({
     outDir: path.resolve(import.meta.dirname, "dist/public"),
     emptyOutDir: true,
   },
-  server: {
+server: {
     host: "0.0.0.0",
-    allowedHosts: true,
+    port: 3003,
+    allowedHosts: [
+      "el-alem-v1.flowstate.foundation",
+      "localhost"
+    ],
     fs: {
       strict: true,
       deny: ["**/.*"],
     },
+  },
+  preview: {
+    host: "0.0.0.0",
+    port: 3003,
+    allowedHosts: [
+      "el-alem-v1.flowstate.foundation",
+    ],
   },
 });
